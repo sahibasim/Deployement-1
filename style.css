@@ -1,0 +1,21 @@
+.container {
+ border: 10px solid yellow;
+background-color: yellow;
+border-radius: 10px;
+width: 800px;
+height: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 350px;
+}
+
+.container div{
+    background-color: black;
+    border-radius: 10PX;
+    width: 110px;
+    height: 30px;
+    color: blanchedalmond;
+    text-align: center;
+}
+
